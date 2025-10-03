@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adopt a Pet</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .header {
+        background-image: url("https://t3.ftcdn.net/jpg/04/81/85/46/360_F_481854656_gHGTnBscKXpFEgVTwAT4DL4NXXNhDKU9.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 60vh;
+        padding: 10px;
+        font-size: 24px;
+        grid-column: 1/3;
+        text-align: center;
+        border-radius: 5px;
+      }
+
+      .about {
+        grid-column: 1/3;
+        height: 200px;
+        text-align: center;
+        padding: 20px 100px;
+      }
+
+      .dog,
+      .cat {
+        text-align: center;
+        height: 160px;
+        width: 500px;
+        margin: auto;
+        box-shadow: 0px 9px 15px -8px rgba(0, 0, 0, 0.75);
+      }
+
+      .dog h1,
+      .cat h1 {
+        padding: 10px;
+        background-color: orange;
+        color: white;
+      }
+
+      .footer {
+        grid-column: 1/3;
+        margin-top: 30px;
+        background-color: dimgray;
+        padding: 15px;
+        color: white;
+        text-align: center;
+      }
+
+      h1 {
+        color: orange;
+        padding: 10px 10px;
+      }
+
+      h3 {
+        color: darkslategrey;
+        padding: 20px 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <h1>PET ADOPTION EVENT</h1>
+        <h3>Shelter the Strays</h3>
+      </div>
+      <div class="about">
+        <h1>About the Event</h1>
+        <hr />
+        <p>
+          Ready to open your heart and home to a furry friend in need? If so,
+          this event is perfect for you! Join us at our Pet Adoption Event, and
+          let us help you welcome the joy and a companionship of a pet into your
+          life
+        </p>
+      </div>
+      <div class="dog">
+        <h1>Adopt a Dog</h1>
+        <p>
+          Monday, Wednesday & Friday <br />
+          <strong> (10.00 am - 05.00 pm) </strong>
+        </p>
+      </div>
+      <div class="cat">
+        <h1>Adopt a Cat</h1>
+        <p>
+          Tuesday, Thursday & Saturday <br />
+          <strong> (10.00 am - 05.00 pm) </strong>
+        </p>
+      </div>
+      <div class="footer">
+        <h1>Get in Touch</h1>
+        <p>
+          Phone Number - 9876543210 <br />
+          Email - petcare@gmail.com
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
